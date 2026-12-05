@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="LoRa Farm Monitor banner" width="100%">
+  <img src="docs/banner.svg" alt="LoRa Farm Monitor banner" width="100%">
 </p>
 
 # LoRa Farm Monitor
@@ -11,7 +11,7 @@ An ESP32 field monitor that reads **soil moisture, rain, temperature and humidit
 ## Dashboard preview
 
 <p align="center">
-  <img src="demo.gif" alt="Dashboard demo: login, LoRa section, sensor charts" width="720">
+  <img src="docs/banner.svg" alt="Dashboard demo: login, LoRa section, sensor charts" width="720">
 </p>
 
 <p align="center"><sub>Recorded from the real dashboard page with simulated data.</sub></p>
