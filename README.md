@@ -8,6 +8,14 @@ An ESP32 field monitor that reads **soil moisture, rain, temperature and humidit
 
 > Built by Nahid's IoT & Software Solutions.
 
+## Dashboard preview
+
+<p align="center">
+  <img src="demo.gif" alt="Dashboard demo: login, LoRa section, sensor charts" width="720">
+</p>
+
+<p align="center"><sub>Recorded from the real dashboard page with simulated data.</sub></p>
+
 ## Features
 
 - **LoRa section at the top of the dashboard**: packets sent, time since last packet, airtime, duty cycle, channel RSSI, TX power, radio settings and the last payload, each with a matching graph.
