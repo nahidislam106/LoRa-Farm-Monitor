@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-labelledby="t d">
+  <title id="t">LoRa Farm Monitor</title>
+  <desc id="d">ESP32 field monitor with LoRa, soil, rain and temperature sensors and a live web dashboard.</desc>
+  <rect width="1280" height="640" fill="#0b121a"/>
+  <g fill="none" stroke="#4aa8ff" stroke-linecap="round">
+    <path d="M1000 330 a60 60 0 0 1 0 -100" stroke-width="10" opacity="1"/>
+    <path d="M1000 380 a110 110 0 0 1 0 -200" stroke-width="10" opacity=".7"/>
+    <path d="M1000 430 a160 160 0 0 1 0 -300" stroke-width="10" opacity=".45"/>
+    <path d="M1000 480 a210 210 0 0 1 0 -400" stroke-width="10" opacity=".25"/>
+  </g>
+  <circle cx="930" cy="280" r="16" fill="#4aa8ff"/>
+  <rect x="926" y="296" width="8" height="120" rx="4" fill="#4aa8ff"/>
+  <g transform="translate(760 490)">
+    <rect width="480" height="130" rx="16" fill="#151f2b" stroke="#263544"/>
+    <rect x="28" y="70" width="26" height="36" rx="4" fill="#6fd08c"/>
+    <rect x="64" y="46" width="26" height="60" rx="4" fill="#6fd08c"/>
+    <rect x="100" y="60" width="26" height="46" rx="4" fill="#8b7bff"/>
+    <rect x="136" y="30" width="26" height="76" rx="4" fill="#8b7bff"/>
+    <rect x="172" y="52" width="26" height="54" rx="4" fill="#ff8a4c"/>
+    <circle cx="300" cy="65" r="38" fill="none" stroke="#263544" stroke-width="14"/>
+    <path d="M300 27 a38 38 0 1 1 -32 58" fill="none" stroke="#3ecf8e" stroke-width="14" stroke-linecap="round"/>
+    <path d="M380 90 L410 62 L440 76 L470 40" fill="none" stroke="#4aa8ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="80" y="250" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="92" font-weight="700" fill="#e8eef4">LoRa Farm</text>
+  <text x="80" y="350" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="92" font-weight="700" fill="#4aa8ff">Monitor</text>
+  <text x="80" y="420" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" fill="#8a9bab">ESP32 + SX127x LoRa + soil, rain and DHT22 sensors</text>
+  <text x="80" y="462" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" fill="#8a9bab">Live dashboard over its own WiFi. No internet needed.</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#e8eef4">
+    <rect x="80" y="500" width="110" height="44" rx="22" fill="#4aa8ff22" stroke="#4aa8ff"/><text x="135" y="530" text-anchor="middle">ESP32</text>
+    <rect x="204" y="500" width="110" height="44" rx="22" fill="#4aa8ff22" stroke="#4aa8ff"/><text x="259" y="530" text-anchor="middle">LoRa</text>
+    <rect x="328" y="500" width="130" height="44" rx="22" fill="#4aa8ff22" stroke="#4aa8ff"/><text x="393" y="530" text-anchor="middle">Arduino</text>
+  </g>
+</svg>
