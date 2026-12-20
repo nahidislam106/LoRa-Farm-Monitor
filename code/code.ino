@@ -31,10 +31,10 @@
 #include <DHT.h>
 
 // ---------- Settings ----------
-const char* AP_SSID  = "Farm";
-const char* AP_PASS  = "12345678";      // min 8 characters
-const char* WEB_USER = "admin";
-const char* WEB_PASS = "1234";
+const char* AP_SSID  = "******";
+const char* AP_PASS  = "*****";      // min 8 characters
+const char* WEB_USER = "******";
+const char* WEB_PASS = "*******";
 
 #define DHT_PIN   4
 #define DHT_TYPE  DHT22                 // DHT11 if you have the blue one
